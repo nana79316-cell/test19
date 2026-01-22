@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>거기 누구 없소?</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Poppins:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="background-animation"></div>
+    <div class="container">
+        <header>
+            <h1>🐰 거기 누구 없소?</h1>
+            <p>청봉초등학교</p>
+        </header>
+
+        <main>
+            <div class="search-panel">
+                <div class="input-group">
+                    <label for="day">요일</label>
+                    <select id="day">
+                        <option value="Mon">월요일</option>
+                        <option value="Tue">화요일</option>
+                        <option value="Wed">수요일</option>
+                        <option value="Thu">목요일</option>
+                        <option value="Fri">금요일</option>
+                    </select>
+                </div>
+                <div class="input-group">
+                    <label for="grade">학년</label>
+                    <select id="grade">
+                        <option value="1">1학년</option>
+                        <option value="2">2학년</option>
+                        <option value="3">3학년</option>
+                        <option value="4">4학년</option>
+                        <option value="5">5학년</option>
+                        <option value="6">6학년</option>
+                    </select>
+                </div>
+                <div class="input-group">
+                    <label for="classNum">반</label>
+                    <select id="classNum">
+                        <!-- Dynamically filled -->
+                    </select>
+                </div>
+                <div class="input-group">
+                    <label for="startPeriod">시작 교시</label>
+                    <select id="startPeriod">
+                        <option value="1">1교시</option>
+                        <option value="2">2교시</option>
+                        <option value="3">3교시</option>
+                        <option value="4">4교시</option>
+                        <option value="5">5교시</option>
+                        <option value="6">6교시</option>
+                    </select>
+                </div>
+                <div class="input-group">
+                    <label for="endPeriod">끝 교시</label>
+                    <select id="endPeriod">
+                        <option value="1">1교시</option>
+                        <option value="2">2교시</option>
+                        <option value="3">3교시</option>
+                        <option value="4">4교시</option>
+                        <option value="5">5교시</option>
+                        <option value="6">6교시</option>
+                    </select>
+                </div>
+                <button id="searchBtn">검색하기 🔍</button>
+            </div>
+
+            <div id="resultsArea" class="results-hidden">
+                <h2>🔎 검색 결과</h2>
+                <div class="table-container">
+                    <table id="resultTable">
+
+                        <tbody>
+                            <!-- Results will be injected here -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
