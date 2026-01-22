@@ -394,6 +394,7 @@ document.getElementById('searchBtn').addEventListener('click', () => {
 
     document.getElementById('resultsArea').style.display = 'block';
 
+    // Hide the header as requested
     const resultsHeader = document.querySelector('#resultsArea h2');
-    resultsHeader.textContent = "🐰 추천 교사 리스트 🐰";
+    if (resultsHeader) resultsHeader.style.display = 'none';
 });
